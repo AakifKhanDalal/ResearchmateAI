@@ -1,0 +1,27 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+
+# Local Storage & Indexes
+backend/storage/uploads/*
+backend/storage/faiss_indexes/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/faiss_indexes/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / IDE
+.vscode/
+.DS_Store
+Thumbs.db
